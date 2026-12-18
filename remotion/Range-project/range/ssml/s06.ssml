@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="id-ID">
+  <voice xml:lang="id-ID">
+    <!-- s06 · The Power of Transfer · mulai 125s, durasi 25s. Jeda awal dihitung relatif terhadap awal scene. -->
+    <break time="800ms"/><mark name="s06_01"/>
+    <prosody rate="125%">Bayangkan seseorang yang menghadapi masalah baru.</prosody>
+    <break time="100ms"/><mark name="s06_02"/>
+    <prosody rate="125%">Orang yang hanya mengandalkan satu pengalaman mungkin mencoba menyelesaikannya dengan cara yang sama seperti sebelumnya.</prosody>
+    <break time="100ms"/><mark name="s06_03"/>
+    <prosody rate="125%">Namun seseorang dengan pengalaman lintas bidang memiliki lebih banyak kemungkinan untuk dipertimbangkan.</prosody>
+    <break time="100ms"/><mark name="s06_04"/>
+    <prosody rate="125%">Ia bisa mengambil prinsip dari satu bidang dan menerapkannya pada persoalan lain.</prosody>
+    <break time="100ms"/><mark name="s06_05"/>
+    <prosody rate="125%">Kemampuan ini disebut <lang xml:lang="en-US">transfer of learning</lang>.</prosody>
+    <break time="100ms"/><mark name="s06_06"/>
+    <prosody rate="125%">Bukan sekadar mengumpulkan pengetahuan, tetapi mengetahui bagaimana menggunakannya dalam situasi yang berbeda.</prosody>
+  </voice>
+</speak>

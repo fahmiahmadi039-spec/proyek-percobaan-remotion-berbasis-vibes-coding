@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="id-ID">
+  <voice xml:lang="id-ID">
+    <!-- s04 · Kind Learning Environments · mulai 74s, durasi 24s. Jeda awal dihitung relatif terhadap awal scene. -->
+    <break time="800ms"/><mark name="s04_01"/>
+    <prosody rate="121%">Tetapi, ada alasan mengapa spesialisasi tetap sangat efektif dalam beberapa bidang.</prosody>
+    <break time="113ms"/><mark name="s04_02"/>
+    <prosody rate="121%">Epstein menjelaskan tentang lingkungan belajar yang memiliki aturan relatif stabil.</prosody>
+    <break time="113ms"/><mark name="s04_03"/>
+    <prosody rate="111%">Misalnya, permainan catur.</prosody>
+    <break time="100ms"/><mark name="s04_04"/>
+    <prosody rate="97%">Aturannya jelas.</prosody>
+    <break time="100ms"/><mark name="s04_05"/>
+    <prosody rate="121%">Kita bisa mengamati hasil sebuah langkah, mengenali kesalahan, lalu memperbaikinya.</prosody>
+    <break time="113ms"/><mark name="s04_06"/>
+    <prosody rate="125%">Dalam kondisi seperti ini, latihan berulang dan spesialisasi dapat menghasilkan kemajuan yang sangat besar.</prosody>
+  </voice>
+</speak>

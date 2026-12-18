@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="id-ID">
+  <voice xml:lang="id-ID">
+    <!-- s05 · Wicked Learning Environments · mulai 98s, durasi 27s. Jeda awal dihitung relatif terhadap awal scene. -->
+    <break time="800ms"/><mark name="s05_01"/>
+    <prosody rate="108%">Namun, tidak semua persoalan memiliki aturan seperti permainan catur.</prosody>
+    <break time="107ms"/><mark name="s05_02"/>
+    <prosody rate="113%">Dalam dunia nyata, masalah sering berubah sebelum kita benar-benar memahami penyebabnya.</prosody>
+    <break time="117ms"/><mark name="s05_03"/>
+    <prosody rate="120%">Sebuah strategi yang berhasil hari ini belum tentu berhasil besok.</prosody>
+    <break time="103ms"/><mark name="s05_04"/>
+    <prosody rate="115%">Umpan balik bisa terlambat, informasi tidak lengkap, dan hubungan antarpermasalahan jauh lebih rumit.</prosody>
+    <break time="100ms"/><mark name="s05_05"/>
+    <prosody rate="116%">Dalam lingkungan seperti inilah, pengalaman yang luas dan kemampuan beradaptasi menjadi semakin penting.</prosody>
+  </voice>
+</speak>

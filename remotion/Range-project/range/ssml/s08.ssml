@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="id-ID">
+  <voice xml:lang="id-ID">
+    <!-- s08 · Final Reflection · mulai 165s, durasi 19s. Jeda awal dihitung relatif terhadap awal scene. -->
+    <break time="500ms"/><mark name="s08_01"/>
+    <prosody rate="125%">Mungkin keunggulan terbesar bukan terletak pada seberapa banyak hal yang kita ketahui.</prosody>
+    <break time="100ms"/><mark name="s08_02"/>
+    <prosody rate="125%">Melainkan pada kemampuan memahami hubungan di antara hal-hal tersebut.</prosody>
+    <break time="100ms"/><mark name="s08_03"/>
+    <prosody rate="125%">Sebab, ketika dunia terus berubah, bukan hanya pengetahuan yang kita butuhkan.</prosody>
+    <break time="100ms"/><mark name="s08_04"/>
+    <prosody rate="125%">Kita juga membutuhkan kemampuan untuk melihat masalah dari sudut pandang yang berbeda.</prosody>
+    <break time="100ms"/><mark name="s08_05"/>
+    <prosody rate="125%">Itulah mengapa memiliki <lang xml:lang="en-US">range</lang> bisa menjadi keunggulan.</prosody>
+  </voice>
+</speak>

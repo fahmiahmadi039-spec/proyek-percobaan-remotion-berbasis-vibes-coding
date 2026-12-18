@@ -1,0 +1,33 @@
+{
+  "name": "range-cinematic",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Range — Why Generalists Triumph. Dokumenter intelektual sinematik (TypeScript + React/Remotion + HTML5), 1080x1920, 30fps, 03:10.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "web": "node scripts/build-web.mjs",
+    "check": "tsc --noEmit && tsx scripts/check-timing.ts",
+    "ssml": "tsx scripts/make-ssml.ts",
+    "still": "remotion still src/index.ts Range out/still.png --frame=1200",
+    "render": "remotion render src/index.ts Range out/video.mp4"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/montserrat": "^5.3.1",
+    "@remotion/cli": "4.0.549",
+    "@remotion/player": "4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

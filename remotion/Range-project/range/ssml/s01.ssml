@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="id-ID">
+  <voice xml:lang="id-ID">
+    <!-- s01 · The Specialization Paradox · mulai 0s, durasi 25s. Jeda awal dihitung relatif terhadap awal scene. -->
+    <break time="3200ms"/><mark name="s01_01"/>
+    <prosody rate="125%">Mengapa sejak kecil kita selalu didorong untuk memilih satu bidang, kemudian terus mengasahnya sampai menjadi ahli?</prosody>
+    <break time="100ms"/><mark name="s01_02"/>
+    <prosody rate="125%">Bukankah semakin banyak pengalaman yang kita miliki, semakin banyak pula kemampuan yang bisa kita gunakan?</prosody>
+    <break time="100ms"/><mark name="s01_03"/>
+    <prosody rate="125%">Namun, dunia justru sering mengajarkan sebaliknya: fokus pada satu hal, abaikan yang lain.</prosody>
+    <break time="100ms"/><mark name="s01_04"/>
+    <prosody rate="125%">Pertanyaannya, apakah menjadi ahli dalam satu bidang selalu menjadi cara terbaik untuk menghadapi dunia?</prosody>
+  </voice>
+</speak>

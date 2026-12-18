@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="id-ID">
+  <voice xml:lang="id-ID">
+    <!-- s03 · Why Breadth Matters · mulai 48s, durasi 26s. Jeda awal dihitung relatif terhadap awal scene. -->
+    <break time="800ms"/><mark name="s03_01"/>
+    <prosody rate="125%">Lalu, mengapa pengalaman yang beragam bisa menjadi keunggulan?</prosody>
+    <break time="100ms"/><mark name="s03_02"/>
+    <prosody rate="125%">Karena pengetahuan tidak selalu bekerja secara terpisah.</prosody>
+    <break time="100ms"/><mark name="s03_03"/>
+    <prosody rate="125%">Bayangkan seorang arsitek yang juga memahami psikologi manusia.</prosody>
+    <break time="100ms"/><mark name="s03_04"/>
+    <prosody rate="125%">Ia bukan hanya memikirkan bentuk bangunan, tetapi juga bagaimana manusia merasa dan berinteraksi di dalamnya.</prosody>
+    <break time="100ms"/><mark name="s03_05"/>
+    <prosody rate="125%">Pengetahuan dari bidang lain bisa memberikan sudut pandang baru terhadap masalah yang sama.</prosody>
+    <break time="100ms"/><mark name="s03_06"/>
+    <prosody rate="125%">Inilah salah satu kekuatan seorang generalis: kemampuan menghubungkan berbagai pengetahuan.</prosody>
+  </voice>
+</speak>

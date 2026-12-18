@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="id-ID">
+  <voice xml:lang="id-ID">
+    <!-- s02 · Two Different Paths · mulai 25s, durasi 23s. Jeda awal dihitung relatif terhadap awal scene. -->
+    <break time="800ms"/><mark name="s02_01"/>
+    <prosody rate="125%"><emphasis level="moderate">David Epstein</emphasis> membahas pertanyaan ini melalui dua perjalanan yang menarik.</prosody>
+    <break time="100ms"/><mark name="s02_02"/>
+    <prosody rate="125%"><emphasis level="moderate">Tiger Woods</emphasis> dikenal mulai menekuni golf sejak sangat muda.</prosody>
+    <break time="100ms"/><mark name="s02_03"/>
+    <prosody rate="125%">Sementara <emphasis level="moderate">Roger Federer</emphasis> menjalani masa eksplorasi dengan mencoba berbagai olahraga sebelum akhirnya berfokus pada tenis.</prosody>
+    <break time="100ms"/><mark name="s02_04"/>
+    <prosody rate="125%">Keduanya mencapai tingkat keahlian yang luar biasa.</prosody>
+    <break time="100ms"/><mark name="s02_05"/>
+    <prosody rate="125%">Namun, perjalanan mereka memperlihatkan satu hal: tidak semua orang harus mengikuti jalur perkembangan yang sama untuk mencapai keunggulan.</prosody>
+  </voice>
+</speak>

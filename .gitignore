@@ -1,0 +1,22 @@
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# Dependencies and generated builds
+**/node_modules/
+**/.gradle/
+**/build/
+**/out/
+**/dist/
+**/coverage/
+
+# Render outputs and temporary archives
+*.mp4
+*.mov
+*.webm
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "act01",
+    "start": 0,
+    "end": 22,
+    "cues": [
+      {
+        "i": 0,
+        "start": 0.4,
+        "end": 3.019672131147541,
+        "text": "Bayangkan dua orang melihat pemimpin yang sama.",
+        "gStart": 0.4,
+        "gEnd": 3.019672131147541
+      },
+      {
+        "i": 1,
+        "start": 3.298360655737705,
+        "end": 5.918032786885247,
+        "text": "Orang pertama menganggapnya sebagai penyelamat.",
+        "gStart": 3.298360655737705,
+        "gEnd": 5.918032786885247
+      },
+      {
+        "i": 2,
+        "start": 6.1270491803278695,
+        "end": 8.300819672131148,
+        "text": "Orang kedua melihatnya sebagai ancaman.",
+        "gStart": 6.1270491803278695,
+        "gEnd": 8.300819672131148
+      },
+      {
+        "i": 3,
+        "start": 8.649180327868853,
+        "end": 11.15737704918033,
+        "text": "Peristiwanya sama. Informasinya mungkin sama.",
+        "gStart": 8.649180327868853,
+        "gEnd": 11.15737704918033
+      },
+      {
+        "i": 4,
+        "start": 11.401229508196723,
+        "end": 14.076639344262297,
+        "text": "Tetapi mengapa kesimpulan mereka begitu berbeda?",
+        "gStart": 11.401229508196723,
+        "gEnd": 14.076639344262297
+      },
+      {
+        "i": 5,
+        "start": 14.425000000000002,
+        "end": 17.100409836065577,
+        "text": "Mungkin, jawabannya bukan hanya tentang politik.",
+        "gStart": 14.425000000000002,
+        "gEnd": 17.100409836065577
+      },
+      {
+        "i": 6,
+        "start": 17.344262295081972,
+        "end": 20.800000000000004,
+        "text": "Melainkan tentang bagaimana pikiran manusia menafsirkan dunia.",
+        "gStart": 17.344262295081972,
+        "gEnd": 20.800000000000004
+      }
+    ]
+  },
+  {
+    "id": "act02",
+    "start": 22,
+    "end": 54,
+    "cues": [
+      {
+        "i": 0,
+        "start": 0.6,
+        "end": 6.541253326881199,
+        "text": "Dalam psikologi politik, pilihan seseorang tidak selalu dibentuk oleh program atau kepentingan pribadi.",
+        "gStart": 22.6,
+        "gEnd": 28.541253326881197
+      },
+      {
+        "i": 1,
+        "start": 6.793612388095813,
+        "end": 9.158577304621339,
+        "text": "Identitas kelompok juga ikut berpengaruh.",
+        "gStart": 28.793612388095813,
+        "gEnd": 31.15857730462134
+      },
+      {
+        "i": 2,
+        "start": 9.483038954754415,
+        "end": 16.520251633196224,
+        "text": "Social Identity Theory menjelaskan bahwa kelompok yang kita ikuti dapat menjadi bagian dari cara kita mendefinisikan diri.",
+        "gStart": 31.483038954754413,
+        "gEnd": 38.520251633196224
+      },
+      {
+        "i": 3,
+        "start": 16.8447132833293,
+        "end": 19.55577062666344,
+        "text": "Dari sana, muncul batas antara kita dan mereka.",
+        "gStart": 38.8447132833293,
+        "gEnd": 41.55577062666344
+      },
+      {
+        "i": 4,
+        "start": 19.880232276796512,
+        "end": 25.87916767481248,
+        "text": "Ketika identitas terlalu melekat, kritik terhadap kelompok sendiri bisa terasa seperti serangan pribadi.",
+        "gStart": 41.88023227679651,
+        "gEnd": 47.87916767481248
+      },
+      {
+        "i": 5,
+        "start": 26.13152673602709,
+        "end": 30.39999999999999,
+        "text": "Saat itu, perbedaan pendapat mudah berubah menjadi pertentangan identitas.",
+        "gStart": 48.13152673602709,
+        "gEnd": 52.39999999999999
+      }
+    ]
+  },
+  {
+    "id": "act03",
+    "start": 54,
+    "end": 88,
+    "cues": [
+      {
+        "i": 0,
+        "start": 0.8,
+        "end": 3.2899589603283177,
+        "text": "Emosi juga ikut membentuk penilaian.",
+        "gStart": 54.8,
+        "gEnd": 57.28995896032832
+      },
+      {
+        "i": 1,
+        "start": 3.592558139534884,
+        "end": 6.705006839945281,
+        "text": "Ketakutan membuat ancaman terasa lebih dekat.",
+        "gStart": 57.59255813953489,
+        "gEnd": 60.705006839945284
+      },
+      {
+        "i": 2,
+        "start": 6.964377564979481,
+        "end": 9.800164158686732,
+        "text": "Harapan membuat perubahan terasa mungkin.",
+        "gStart": 60.96437756497948,
+        "gEnd": 63.800164158686734
+      },
+      {
+        "i": 3,
+        "start": 10.059534883720932,
+        "end": 13.725307797537623,
+        "text": "Kemarahan dapat mengubah cara kita menilai peristiwa.",
+        "gStart": 64.05953488372093,
+        "gEnd": 67.72530779753762
+      },
+      {
+        "i": 4,
+        "start": 14.114363885088922,
+        "end": 16.950150478796175,
+        "text": "Emosi bukan berarti kita kehilangan akal.",
+        "gStart": 68.11436388508892,
+        "gEnd": 70.95015047879617
+      },
+      {
+        "i": 5,
+        "start": 17.25274965800274,
+        "end": 22.301833105335163,
+        "text": "Namun, emosi dapat memengaruhi informasi mana yang lebih kita perhatikan.",
+        "gStart": 71.25274965800274,
+        "gEnd": 76.30183310533516
+      },
+      {
+        "i": 6,
+        "start": 22.647660738714094,
+        "end": 32.400000000000006,
+        "text": "Dalam kondisi tertentu, kita tidak hanya menilai apa yang dikatakan, tetapi juga siapa yang mengatakannya dan kelompok mana yang diwakilinya.",
+        "gStart": 76.6476607387141,
+        "gEnd": 86.4
+      }
+    ]
+  },
+  {
+    "id": "act04",
+    "start": 88,
+    "end": 118,
+    "cues": [
+      {
+        "i": 0,
+        "start": 0.6,
+        "end": 2.971625198517734,
+        "text": "Di sinilah motivated reasoning berperan.",
+        "gStart": 88.6,
+        "gEnd": 90.97162519851773
+      },
+      {
+        "i": 1,
+        "start": 3.3051349920592905,
+        "end": 9.115616728427739,
+        "text": "Kita terkadang memproses informasi dengan cara yang cenderung mempertahankan keyakinan sebelumnya.",
+        "gStart": 91.3051349920593,
+        "gEnd": 97.11561672842774
+      },
+      {
+        "i": 2,
+        "start": 9.412069878242455,
+        "end": 11.842985706723134,
+        "text": "Informasi yang sejalan terasa meyakinkan.",
+        "gStart": 97.41206987824245,
+        "gEnd": 99.84298570672314
+      },
+      {
+        "i": 3,
+        "start": 12.065325569084171,
+        "end": 14.31836950767602,
+        "text": "Yang berlawanan diperiksa lebih keras.",
+        "gStart": 100.06532556908417,
+        "gEnd": 102.31836950767602
+      },
+      {
+        "i": 4,
+        "start": 14.763049232398094,
+        "end": 18.02403388035998,
+        "text": "Ironisnya, kita bisa merasa sedang mencari kebenaran...",
+        "gStart": 102.76304923239809,
+        "gEnd": 106.02403388035998
+      },
+      {
+        "i": 5,
+        "start": 18.505770248808894,
+        "end": 20.521651667548966,
+        "text": "Padahal sedang mencari pembenaran.",
+        "gStart": 106.50577024880889,
+        "gEnd": 108.52165166754897
+      },
+      {
+        "i": 6,
+        "start": 20.929274748544202,
+        "end": 24.130968766543145,
+        "text": "Karena itu, jangan berhenti pada satu potongan berita.",
+        "gStart": 108.9292747485442,
+        "gEnd": 112.13096876654315
+      },
+      {
+        "i": 7,
+        "start": 24.390365272631023,
+        "end": 28.6,
+        "text": "Periksa sumber, konteks, dan bukti yang mendukung maupun menyangkalnya.",
+        "gStart": 112.39036527263102,
+        "gEnd": 116.6
+      }
+    ]
+  },
+  {
+    "id": "act05",
+    "start": 118,
+    "end": 147,
+    "cues": [
+      {
+        "i": 0,
+        "start": 0.8,
+        "end": 4.975189873417722,
+        "text": "Ini bukan berarti semua orang mudah dimanipulasi atau semua keputusan politik tidak rasional.",
+        "gStart": 118.8,
+        "gEnd": 122.97518987341772
+      },
+      {
+        "i": 1,
+        "start": 5.199662447257384,
+        "end": 9.150379746835444,
+        "text": "Justru, memahami bias memberi kita kesempatan untuk berhenti sejenak dan berpikir ulang.",
+        "gStart": 123.19966244725738,
+        "gEnd": 127.15037974683544
+      },
+      {
+        "i": 2,
+        "start": 9.402911392405064,
+        "end": 13.174050632911394,
+        "text": "Sebelum bertanya siapa yang memengaruhi masyarakat, tanyakan juga pada diri sendiri.",
+        "gStart": 127.40291139240506,
+        "gEnd": 131.1740506329114
+      },
+      {
+        "i": 3,
+        "start": 13.398523206751056,
+        "end": 14.655569620253166,
+        "text": "Mengapa aku mempercayai ini?",
+        "gStart": 131.39852320675107,
+        "gEnd": 132.65556962025317
+      },
+      {
+        "i": 4,
+        "start": 14.85198312236287,
+        "end": 17.54565400843882,
+        "text": "Karena buktinya kuat, atau karena sesuai dengan keyakinanku?",
+        "gStart": 132.85198312236287,
+        "gEnd": 135.54565400843882
+      },
+      {
+        "i": 5,
+        "start": 17.8262447257384,
+        "end": 20.20565400843882,
+        "text": "Kedewasaan politik bukan tentang selalu merasa benar.",
+        "gStart": 135.8262447257384,
+        "gEnd": 138.2056540084388
+      },
+      {
+        "i": 6,
+        "start": 20.430126582278483,
+        "end": 22.36059071729958,
+        "text": "Melainkan berani menguji keyakinan sendiri.",
+        "gStart": 138.4301265822785,
+        "gEnd": 140.36059071729957
+      },
+      {
+        "i": 7,
+        "start": 22.641181434599158,
+        "end": 27.400000000000002,
+        "text": "Sebab, masyarakat yang sehat membutuhkan warga yang mampu berbeda pendapat tanpa berhenti berpikir jernih.",
+        "gStart": 140.64118143459916,
+        "gEnd": 145.4
+      }
+    ]
+  },
+  {
+    "id": "credits",
+    "start": 147,
+    "end": 150,
+    "cues": []
+  }
+]

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<speak version="1.1" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="id-ID">
+  <voice xml:lang="id-ID">
+    <!-- s07 · The Counterargument · mulai 150s, durasi 15s. Jeda awal dihitung relatif terhadap awal scene. -->
+    <break time="500ms"/><mark name="s07_01"/>
+    <prosody rate="125%">Tentu saja, ini bukan berarti generalis selalu lebih unggul.</prosody>
+    <break time="100ms"/><mark name="s07_02"/>
+    <prosody rate="125%">Dunia tetap membutuhkan spesialis yang memiliki kedalaman pengetahuan dan kemampuan teknis.</prosody>
+    <break time="100ms"/><mark name="s07_03"/>
+    <prosody rate="125%">Namun, spesialisasi tanpa kemampuan melihat gambaran yang lebih luas juga memiliki keterbatasan.</prosody>
+    <break time="100ms"/><mark name="s07_04"/>
+    <prosody rate="125%">Keduanya memiliki peran yang berbeda.</prosody>
+  </voice>
+</speak>
